@@ -1,9 +1,11 @@
 ---
-name: sentinel
+name: sentinel-proxy
+title: Sentinel-Proxy AI Firewall
 description: AI Firewall for Open Claw agents. Scrubs inbound messages and tool results for prompt injection, jailbreaks, and data exfiltration attempts using Sentinel's multi-layer detection pipeline.
 version: 1.0.0
 author: skyblue-soft
 license: MIT
+homepage: https://github.com/c0ri/sentinel-skills 
 ---
 
 # Sentinel AI Firewall
