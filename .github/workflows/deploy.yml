@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - 'clawhub/sentinel-proxy/**' # Only deploy when files in this folder change
+  workflow_dispatch: {}
 
 jobs:
   deploy:
